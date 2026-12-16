@@ -8,6 +8,7 @@
 
 # How to start ?
 If you on a Linux x64 system then you are good to go:
+
  $ lua morty.lua
  
 or
@@ -15,6 +16,7 @@ or
  $ ./morty-gui 
  
  for the "windowed" terminal program.
+
 
 # What is Morty ?
 
