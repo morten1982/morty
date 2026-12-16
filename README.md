@@ -120,6 +120,7 @@ F5                 - execute script or compile file
 F7                 - select Language for syntax highlighting
 F8                 - show compiler string -> you can add this if you want
 
+
 [Filebrowser]:
 --------------
 
@@ -130,6 +131,8 @@ UP / DOWN
 PAGE Up / Down     - move selection
 DEL                - Delete selection, if folder: delete folder recursiv (!)
                      -> so be careful 
+          
+                     
 
 
 
