@@ -49,7 +49,7 @@ Linux only !
 If you load a file -> non ascii characters were translated to <?> and
 tabs are translated to whitespaces - remind this ! :)
 
-The Filebrowser requires luafilesystem (lfs) to do some file operation stuff.
+The Filebrowser requires luafilesystem (lfs) to do some file operation stuff:
 
 ![pic3](images/quickshot_03.png)
 
@@ -67,11 +67,9 @@ Morty should be responsive if you change the terminal size
 This is another "Linux only" option.
 
 morty-gui is just a simple GTK2 program that holds an VTE Terminal widget to
-make morty.lua as a "window" in GUI mode.
+make morty.lua as a "window" in GUI mode:
 
 ![pic7](images/quickshot_07.png)
-
-![pic1](images/quickshot_08.png)
 
 
 Feel free to use this as a blueprint for your stuff or just for learning Lua.
@@ -96,6 +94,8 @@ Morten.
 ![pic4](images/quickshot_04.png)
 
 ![pic6](images/quickshot_06.png)
+
+![pic1](images/quickshot_08.png)
 
 
 
