@@ -91,6 +91,48 @@ Greetings
 Morten.
 
 
+# Using morty:
+
+Shortcuts 
+
+[Editor]:
+---------
+
+ARROW-Keys         - Move cursor
+Shift Left / Right - unset / set mark at line
+Shift Up / Down    - the same if your terminal can do this
+ALT + Left / Right - set cursor at begin / end of line
+PAGE Up / Down     - Move Cursor one page up / down
+CTRL Left / Right  - select next / previous tab
+CTRL + N           - make new tab
+CTRL + U           - unset all marks, clear Clipboard
+CTRL + C           - copy marked lines -> in Clipboard
+CTRL + X           - cut marked lines -> in Clipboard
+CTRL + V           - paste Clipboard at postion
+CTRL + Z           - Undo
+CTRL + Y           - Redo
+CTRL + S           - Save file
+CTRL + O           - Open Filebrowser
+TAB                - do tab or insert Autocomplete
+CTRL + H           - open Help
+CTRL + Q           - close tab; if last tab -> close Morty
+F5                 - execute script or compile file 
+F7                 - select Language for syntax highlighting
+F8                 - show compiler string -> you can add this if you want
+
+[Filebrowser]:
+--------------
+
+CTRL + C           - Close Filebrowser
+CTRL + N           - Make new file or folder
+ENTER              - Select file or folder; if folder, open it
+UP / DOWN 
+PAGE Up / Down     - move selection
+DEL                - Delete selection, if folder: delete folder recursiv (!)
+                     -> so be careful 
+
+
+
 ![pic5](images/quickshot_05.png)
 
 
