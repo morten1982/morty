@@ -1,4 +1,4 @@
-!(images/morty_256x256.png)
+![morty](images/morty_256x256.png)
 
 
 # Morty - Morten's Terminal Text Editor written in Lua
