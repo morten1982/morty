@@ -93,9 +93,9 @@ Morten.
 
 ![pic4](images/quickshot_04.png)
 
-![pic6](images/quickshot_06.png)
+![pic5](images/quickshot_05.png)
 
-![pic1](images/quickshot_08.png)
+![pic8](images/quickshot_08.png)
 
 
 
