@@ -1,5 +1,5 @@
 # morty
-![Morty](https://github.com/morten1982/morty/images/morty_256x256.png)
+!(https://github.com/morten1982/morty/blob/master/images/morty_256x256.png)
 Morty - Morten's Terminal Text Editor written in Lua
 
 # How to start ?
