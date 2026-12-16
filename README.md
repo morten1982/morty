@@ -69,6 +69,11 @@ This is another "Linux only" option.
 morty-gui is just a simple GTK2 program that holds an VTE Terminal widget to
 make morty.lua as a "window" in GUI mode.
 
+![pic7](images/quickshot_07.png)
+
+![pic1](images/quickshot_08.png)
+
+
 Feel free to use this as a blueprint for your stuff or just for learning Lua.
 I worked 7 weeks for it. Some parts are AI assisted. E.g:
 - the great UNDO / REDO stack :) 
@@ -87,8 +92,10 @@ Greetings
 
 Morten.
 
+
 ![pic4](images/quickshot_04.png)
 
-![pic5](images/quickshot_05.png)
+![pic6](images/quickshot_06.png)
+
 
 
