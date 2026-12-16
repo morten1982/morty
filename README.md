@@ -17,6 +17,8 @@ or
 
 # What is Morty ?
 
+![pic1](images/quickshot_01.png)
+
 Morty is a terminal code / text editor written in Lua using Ansi Escape Sequences.
 
 It started to become something like kilo (the c editor written in 1000 lines of code).
@@ -30,6 +32,8 @@ you can add some more languages: they are hold in:
 highlighter.lua in /modules
 The Highlighter is as simple as possible: so multiline comments or strings are
 not supported.
+
+![pic2](images/quickshot_02.png)
 
 in commands.lua in /modules: you can change the commands to start with F5.
 For example: you can change gcc to another compiler of your choice.
@@ -46,6 +50,9 @@ If you load a file -> non ascii characters were translated to <?> and
 tabs are translated to whitespaces - remind this ! :)
 
 The Filebrowser requires luafilesystem (lfs) to do some file operation stuff.
+
+![pic3](images/quickshot_03.png)
+
 
 It uses some shared libs that can be found in /libs 
 raw_mode.so and resize.so 
@@ -79,3 +86,9 @@ Feel free to fork it and make it better.
 Greetings
 
 Morten.
+
+![pic4](images/quickshot_04.png)
+
+![pic5](images/quickshot_05.png)
+
+
