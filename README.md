@@ -65,6 +65,7 @@ I worked 7 weeks for it. Some parts are AI assisted. E.g:
 - mortylua.c has also some AI assisted things in it.
   => it is a snapshot and static linked Lua 5.4 interpreter.
 - mortyrocks can install lua-modules via luarocks in the /lib section.
+- and of course the nice green monster symbol ;)
  
 I'am not a professional developer, just doing this at my freetime for fun.
 I used it to learn Lua (string manipulation, I/O stuff; Ansi Sequences)
