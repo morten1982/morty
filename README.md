@@ -1,6 +1,8 @@
 # morty
 Morty - Morten's Terminal Text Editor written in Lua
 
+![alt text](https://github.com/morten1982/morty/blob/master/images/morty.png)
+
 # How to start ?
 If you on a Linux x64 system then you are good to go:
  $ lua morty.lua
