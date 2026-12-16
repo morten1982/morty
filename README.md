@@ -2,7 +2,9 @@
 
 !(https://github.com/morten1982/morty/tree/main/images/morty_256x256.png)
 
-Morty - Morten's Terminal Text Editor written in Lua
+
+
+# Morty - Morten's Terminal Text Editor written in Lua
 
 # How to start ?
 If you on a Linux x64 system then you are good to go:
