@@ -1,10 +1,19 @@
 # morty
 Morty - Morten's Terminal Text Editor written in Lua
 
+# How to start ?
+If you on a Linux x64 system then you are good to go:
+ $ lua morty.lua
+ 
+or
+
+ $ ./morty-gui 
+ 
+ for the "windowed" terminal program.
 
 # What is Morty ?
 
-Morty is a terminal code / text editor written in lua using Ansi Escape Sequences.
+Morty is a terminal code / text editor written in Lua using Ansi Escape Sequences.
 
 It started to become something like kilo (the c editor written in 1000 lines of code).
 But as times go by: I thought it would be great to do something like nano. 
@@ -16,9 +25,9 @@ Lua, Ruby, Python
 you can add some more languages: they are hold in:
 highlighter.lua in /modules
 The Highlighter is as simple as possible: so multiline comments or strings are
- not supported
+not supported.
 
-in modules/commands.lua you can change the commands to start with F5.
+in commands.lua in /modules: you can change the commands to start with F5.
 For example: you can change gcc to another compiler of your choice.
 Make sure %s is present either once (script) or twice (compiled language).
 
@@ -30,7 +39,7 @@ But you have to rewrite it.
 It uses a lot of commands for linux, so it is:
 Linux only !
 If you load a file -> non ascii characters were translated to <?> and
-tabs are translated to whitespaces.
+tabs are translated to whitespaces - remind this ! :)
 
 The Filebrowser requires luafilesystem (lfs) to do some file operation stuff.
 
