@@ -2,7 +2,7 @@
 Morty - Morten's Terminal Text Editor written in Lua
 
 
-#[What is Morty ?]
+# What is Morty ?
 
 Morty is a terminal code / text editor written in lua using Ansi Escape Sequences.
 
@@ -22,13 +22,15 @@ in modules/commands.lua you can change the commands to start with F5.
 For example: you can change gcc to another compiler of your choice.
 Make sure %s is present either once (script) or twice (compiled language).
 
-It can only do ASCII.
+# It can only do ASCII.
 Why? 
 Because it uses lua's <#string>-operator to get the length of a line.
 It is open source -> if you want to implement UTF-8 -> do it :)
 But you have to rewrite it. 
 It uses a lot of commands for linux, so it is:
 Linux only !
+If you load a file -> <non ascii>-characters were translated to <?> and
+</t> are translated to whitespaces
 
 The Filebrowser requires luafilesystem (lfs) to do some file operation stuff.
 
