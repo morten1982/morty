@@ -91,9 +91,11 @@ Greetings
 Morten.
 
 
+![pic5](images/quickshot_05.png)
+
+
 ![pic4](images/quickshot_04.png)
 
-![pic5](images/quickshot_05.png)
 
 ![pic8](images/quickshot_08.png)
 
