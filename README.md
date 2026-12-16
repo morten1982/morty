@@ -71,7 +71,7 @@ I worked 7 weeks for it. Some parts are AI assisted. E.g:
 - mortyrocks can install lua-modules via luarocks in the /lib section.
 - and of course the nice green monster symbol ;)
  
-I'am not a professional developer, just doing this at my freetime for fun.
+I'm not a professional developer, just doing this at my freetime for fun.
 I used it to learn Lua (string manipulation, I/O stuff; Ansi Sequences)
 
 Feel free to fork it and make it better.
