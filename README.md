@@ -6,6 +6,10 @@
 # How to start ?
 If you on a Linux x64 system then you are good to go:
 
+- you need Lua 5.4
+- and lfs from luarocks
+
+
  $ lua morty.lua
  
 or
