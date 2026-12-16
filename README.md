@@ -30,7 +30,7 @@ But you have to rewrite it.
 It uses a lot of commands for linux, so it is:
 Linux only !
 If you load a file -> non ascii characters were translated to <?> and
-</t> are translated to whitespaces.
+tabs are translated to whitespaces.
 
 The Filebrowser requires luafilesystem (lfs) to do some file operation stuff.
 
