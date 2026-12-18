@@ -80,9 +80,9 @@ Feel free to use this as a blueprint for your stuff or just for learning Lua.
 I worked 7 weeks for it. Some parts are AI assisted. E.g:
 - the great UNDO / REDO stack :) 
 - and the Tabs.lua file.
-- mortylua.c has also some AI assisted things in it.
+- m-lua.c has also some AI assisted things in it.
   => it is a snapshot and static linked Lua 5.4 interpreter.
-- mortyrocks can install lua-modules via luarocks in the /lib section.
+- m-luarocks can install lua-modules via luarocks in the /lib section.
 - and of course the nice green monster symbol ;)
  
 I'm not a professional developer, just doing this at my freetime for fun.
